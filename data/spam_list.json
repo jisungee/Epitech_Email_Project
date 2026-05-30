@@ -1,0 +1,9 @@
+[
+  {
+    "sender": "promo@casino.example",
+    "reason": "스팸성 키워드가 포함되어 있습니다.",
+    "mail_id": "mail_002",
+    "subject": "무료 쿠폰 당첨 안내",
+    "registered_at": "2026-05-30T06:18:37.028658+00:00"
+  }
+]

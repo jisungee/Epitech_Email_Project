@@ -1,0 +1,18 @@
+[
+  {
+    "to": "planner@example.com",
+    "subject": "Re: 회의 일정 확인 요청",
+    "body": "안녕하세요. 요청하신 일정 확인했습니다. 제안해주신 시간으로 진행 가능합니다.",
+    "source_mail_id": "mail_001",
+    "status": "drafted",
+    "created_at": "2026-05-30T06:18:37.028287+00:00"
+  },
+  {
+    "to": "customer@example.com",
+    "subject": "Re: 서비스 이용 문의",
+    "body": "안녕하세요. 문의 주셔서 감사합니다. 요청하신 내용은 확인 후 안내드리겠습니다.",
+    "source_mail_id": "mail_006",
+    "status": "drafted",
+    "created_at": "2026-05-30T06:18:37.028870+00:00"
+  }
+]

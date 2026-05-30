@@ -1,0 +1,206 @@
+[
+  {
+    "mail_id": "mail_001",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028231+00:00"
+  },
+  {
+    "mail_id": "mail_001",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028277+00:00",
+    "category": "AUTO_REPLY"
+  },
+  {
+    "mail_id": "mail_001",
+    "agent": "reply_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028281+00:00"
+  },
+  {
+    "mail_id": "mail_001",
+    "agent": "reply_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028289+00:00"
+  },
+  {
+    "mail_id": "mail_001",
+    "agent": "schedule_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028291+00:00"
+  },
+  {
+    "mail_id": "mail_001",
+    "agent": "schedule_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028480+00:00"
+  },
+  {
+    "mail_id": "mail_002",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028624+00:00"
+  },
+  {
+    "mail_id": "mail_002",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028651+00:00",
+    "category": "SPAM"
+  },
+  {
+    "mail_id": "mail_002",
+    "agent": "spam_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028655+00:00"
+  },
+  {
+    "mail_id": "mail_002",
+    "agent": "spam_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028661+00:00"
+  },
+  {
+    "mail_id": "mail_003",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028673+00:00"
+  },
+  {
+    "mail_id": "mail_003",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028685+00:00",
+    "category": "NO_RESPONSE_NEEDED"
+  },
+  {
+    "mail_id": "mail_004",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028815+00:00"
+  },
+  {
+    "mail_id": "mail_004",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028835+00:00",
+    "category": "NEEDS_HUMAN_DECISION"
+  },
+  {
+    "mail_id": "mail_005",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028894+00:00"
+  },
+  {
+    "mail_id": "mail_005",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028912+00:00",
+    "category": "NO_DECISION_NEEDED"
+  },
+  {
+    "mail_id": "mail_006",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028847+00:00"
+  },
+  {
+    "mail_id": "mail_006",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028862+00:00",
+    "category": "AUTO_REPLY"
+  },
+  {
+    "mail_id": "mail_006",
+    "agent": "reply_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.028865+00:00"
+  },
+  {
+    "mail_id": "mail_006",
+    "agent": "reply_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.028872+00:00"
+  },
+  {
+    "mail_id": "mail_007",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.029299+00:00"
+  },
+  {
+    "mail_id": "mail_007",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.029311+00:00",
+    "category": "NEEDS_HUMAN_DECISION"
+  },
+  {
+    "mail_id": "mail_008",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.029348+00:00"
+  },
+  {
+    "mail_id": "mail_008",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.029359+00:00",
+    "category": "NEEDS_HUMAN_DECISION"
+  },
+  {
+    "mail_id": "mail_009",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.029373+00:00"
+  },
+  {
+    "mail_id": "mail_009",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.029384+00:00",
+    "category": "NO_DECISION_NEEDED"
+  },
+  {
+    "mail_id": "mail_010",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.029321+00:00"
+  },
+  {
+    "mail_id": "mail_010",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.029331+00:00",
+    "category": "NEEDS_HUMAN_DECISION"
+  },
+  {
+    "mail_id": "mail_011",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.029488+00:00"
+  },
+  {
+    "mail_id": "mail_011",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.029508+00:00",
+    "category": "NO_RESPONSE_NEEDED"
+  },
+  {
+    "mail_id": "mail_012",
+    "agent": "classifier_agent",
+    "status": "started",
+    "timestamp": "2026-05-30T06:18:37.029538+00:00"
+  },
+  {
+    "mail_id": "mail_012",
+    "agent": "classifier_agent",
+    "status": "completed",
+    "timestamp": "2026-05-30T06:18:37.029565+00:00",
+    "category": "NO_DECISION_NEEDED"
+  }
+]

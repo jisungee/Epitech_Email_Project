@@ -1,0 +1,11 @@
+[
+  {
+    "title": "회의",
+    "date": "2026-06-01",
+    "time": "14:00",
+    "source_mail_id": "mail_001",
+    "participant": "planner@example.com",
+    "status": "tentative",
+    "created_at": "2026-05-30T06:18:37.028476+00:00"
+  }
+]

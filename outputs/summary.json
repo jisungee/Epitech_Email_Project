@@ -1,0 +1,9 @@
+{
+  "total": 12,
+  "spam": 1,
+  "auto_reply": 2,
+  "needs_human_decision": 4,
+  "no_response_needed": 2,
+  "no_decision_needed": 3,
+  "generated_at": "2026-05-30T06:18:37.029822+00:00"
+}
